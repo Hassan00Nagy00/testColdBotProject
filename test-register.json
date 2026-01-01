@@ -1,0 +1,7 @@
+{
+    "name": "Test Individual",
+    "email": "testind999@example.com",
+    "password": "Password123!",
+    "confirmPassword": "Password123!",
+    "accountType": "individual"
+}

@@ -1,0 +1,1194 @@
+{
+  "timestamp": "2025-12-21T19:28:02.666Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:115:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:28:08.318Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:115:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:29:43.940Z",
+  "message": "orderId is not defined",
+  "stack": "ReferenceError: orderId is not defined\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:106:14)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:30:06.000Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:152:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:30:19.284Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:152:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:31:17.965Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:01:16.332Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4HO8C-3CAF4Z",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:31:17.968Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:31:34.125Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:01:33.857Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4I1R5-AB89SH",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:31:34.127Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:32:43.096Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:02:42.824Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4JIYW-JVCHT4",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:32:43.098Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:32:59.212Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 401,
+  "kashierResponse": {
+    "error": "Authorization error",
+    "message": "Invalid token"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:02:55.684Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4JSW4-3YUOU1",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:32:59.214Z",
+  "message": "Invalid token",
+  "stack": "Error: Invalid token\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:33:03.832Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 401,
+  "kashierResponse": {
+    "error": "Authorization error",
+    "message": "Invalid token"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:03:03.410Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4JYUQ-XUCFYM",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:33:03.834Z",
+  "message": "Invalid token",
+  "stack": "Error: Invalid token\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:33:08.354Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 401,
+  "kashierResponse": {
+    "error": "Authorization error",
+    "message": "Invalid token"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:03:08.215Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG4K2K7-H4JG4P",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:33:08.355Z",
+  "message": "Invalid token",
+  "stack": "Error: Invalid token\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:47:51.809Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 401,
+  "kashierResponse": {
+    "error": "Authorization error",
+    "message": "Invalid token"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:17:47.099Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG52WPN-NDUYLV",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:47:51.812Z",
+  "message": "Invalid token",
+  "stack": "Error: Invalid token\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T19:48:12.407Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 401,
+  "kashierResponse": {
+    "error": "Authorization error",
+    "message": "Invalid token"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:18:12.165Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG53G1X-R2YLJW",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adel5842asd0@gmail.com",
+      "reference": "6948419ab98d31476b2e41f4"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('6948419ab98d31476b2e41f3'),\n  name: 'ghgh',\n  slug: 'ghgh-0daed1fa',\n  type: 'team',\n  currentPlanId: null,\n  ownerId: new ObjectId('6948419ab98d31476b2e41f4'),\n  createdAt: 2025-12-21T18:51:07.076Z,\n  updatedAt: 2025-12-21T18:51:07.076Z,\n  __v: 0\n}",
+      "userId": "6948419ab98d31476b2e41f4",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T19:48:12.409Z",
+  "message": "Invalid token",
+  "stack": "Error: Invalid token\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:07:29.763Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:07:32.689Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:14:37.302Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:44:36.270Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG61ECU-GZSLMW",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:14:37.305Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:166:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:03.832Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:47:02.275Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG64J0J-V841YV",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:03.841Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:18.060Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:47:17.473Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG64UQP-EL0OP6",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:18.062Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:35.066Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:47:34.791Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG6583R-NYLIAR",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:17:35.068Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:20:35.991Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:50:34.868Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG6931W-FNO92B",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:20:35.993Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:20:46.406Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:50:46.144Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "1250.00",
+    "currency": "EGP",
+    "order": "ORD-MJG69BR4-C7020L",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Enterprise Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cc9537ab52e913c80e",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Enterprise"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:20:46.408Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:22:13.576Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:52:13.268Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG6B6Z8-BV99MB",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:22:13.578Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:22:59.951Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:52:58.888Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG6C66G-TRKTD2",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:22:59.955Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T20:23:05.083Z",
+  "type": "KASHIER_API_ERROR",
+  "status": 404,
+  "kashierResponse": {
+    "error": {
+      "cause": "The request object is invalid"
+    },
+    "messages": {
+      "en": "API Key Not Found",
+      "ar": "API Key Not Found"
+    },
+    "status": "FAILURE"
+  },
+  "sessionPayload": {
+    "expireAt": "2025-12-21T20:53:04.163Z",
+    "maxFailureAttempts": 3,
+    "paymentType": "credit",
+    "amount": "499.00",
+    "currency": "EGP",
+    "order": "ORD-MJG6CA8Z-TJB0EJ",
+    "merchantRedirect": "http://localhost:5173/payment/callback",
+    "display": "en",
+    "type": "one-time",
+    "allowedMethods": "card,wallet",
+    "merchantId": "MID-36918-869",
+    "failureRedirect": true,
+    "brandColor": "#6366F1",
+    "defaultMethod": "card",
+    "description": "Professional Plan - monthly subscription",
+    "manualCapture": false,
+    "customer": {
+      "email": "adiasdle@gmail.com",
+      "reference": "694855264237868887523c5f"
+    },
+    "saveCard": "optional",
+    "enable3DS": true,
+    "serverWebhook": "http://localhost:5500/api/payment/webhook",
+    "metaData": {
+      "planId": "694848cb9537ab52e913c80d",
+      "orgId": "{\n  _id: new ObjectId('694855264237868887523c5e'),\n  name: 'sd',\n  slug: 'sd-afb06206',\n  type: 'team',\n  currentPlanId: {\n    limits: {\n      maxAgents: 1,\n      maxUsers: 1,\n      dailyCallLimit: 10,\n      maxConcurrentCalls: 1,\n      maxMinutesPerMonth: 60,\n      maxPhoneNumbers: 1\n    },\n    _id: new ObjectId('694855254237868887523c5c'),\n    name: 'Free',\n    code: 'free',\n    priceMonthly: 0,\n    description: 'Free plan with basic features',\n    features: [ '1 AI Agent', '3 calls per day', 'Basic analytics' ],\n    isActive: true,\n    createdAt: 2025-12-21T20:14:29.984Z,\n    updatedAt: 2025-12-21T20:14:29.984Z,\n    __v: 0\n  },\n  ownerId: new ObjectId('694855264237868887523c5f'),\n  createdAt: 2025-12-21T20:14:30.228Z,\n  updatedAt: 2025-12-21T20:14:30.228Z,\n  __v: 0\n}",
+      "userId": "694855264237868887523c5f",
+      "billingPeriod": "monthly",
+      "planName": "Professional"
+    }
+  }
+}
+---
+{
+  "timestamp": "2025-12-21T20:23:05.088Z",
+  "message": "Failed to create payment session",
+  "stack": "Error: Failed to create payment session\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:177:21)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T21:05:56.923Z",
+  "message": "The \"key\" argument must be of type string or an instance of ArrayBuffer, Buffer, TypedArray, DataView, KeyObject, or CryptoKey. Received undefined",
+  "stack": "TypeError [ERR_INVALID_ARG_TYPE]: The \"key\" argument must be of type string or an instance of ArrayBuffer, Buffer, TypedArray, DataView, KeyObject, or CryptoKey. Received undefined\n    at prepareSecretKey (node:internal/crypto/keys:689:11)\n    at new Hmac (node:internal/crypto/hash:141:9)\n    at Object.createHmac (node:crypto:163:10)\n    at generateKashierHash (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:29:23)\n    at exports.createPaymentSession (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\Controllers\\paymentController.js:105:18)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-21T21:15:04.326Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-21T22:18:51.127Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-21T22:19:20.909Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at trimPrefix (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:342:13)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:297:9\n    at processParams (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:582:12)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:291:5)\n    at Function.handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-21T22:19:47.997Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:190:21\n    at getSecret (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:97:14)\n    at module.exports [as verify] (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\jsonwebtoken\\verify.js:101:10)\n    at authenticate (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\middleware\\authMiddleware.js:13:25)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\lib\\layer.js:152:17)\n    at C:\\Users\\top\\Desktop\\VoiceFlow-Ai\\server\\node_modules\\router\\index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-27T13:31:26.925Z",
+  "message": "Kashier configuration missing: merchantId or apiKey",
+  "stack": "Error: Kashier configuration missing: merchantId or apiKey\n    at exports.createPaymentSession (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Controllers/paymentController.js:106:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)"
+}
+---
+{
+  "timestamp": "2025-12-27T13:52:45.314Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T13:53:36.062Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T13:53:37.411Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T13:53:58.515Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T13:53:58.517Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:117:3)\n    at handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-27T15:11:36.695Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:117:3)\n    at handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-27T20:15:18.967Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T20:15:22.815Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:342:13)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:297:9\n    at processParams (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:582:12)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:291:5)\n    at router.handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-27T20:15:22.818Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at next (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/route.js:117:3)\n    at handle (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/lib/layer.js:152:17)\n    at /home/junixrez/Desktop/REPOs/VoiceFlow-Ai/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T13:07:10.055Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-28T13:07:10.478Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T13:51:49.566Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T14:07:21.971Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-28T14:07:22.143Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T15:11:33.182Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T17:05:19.340Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-28T17:58:27.772Z",
+  "message": "Payment validation failed: paymentMethod: `free` is not a valid enum value for path `paymentMethod`.",
+  "stack": "ValidationError: Payment validation failed: paymentMethod: `free` is not a valid enum value for path `paymentMethod`.\n    at Document.invalidate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3370:32)\n    at validatePath (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3145:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Promise.all (index 8)\n    at async model.$__validate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3086:3)\n    at async model.validate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:2663:5)\n    at async model.validateBeforeSave (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)\n    at async Kareem.execPre (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/kareem/index.js:65:24)\n    at async model.$__save (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/model.js:369:5)\n    at async model.save (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/model.js:609:5)"
+}
+---
+{
+  "timestamp": "2025-12-28T17:58:28.934Z",
+  "message": "Payment validation failed: paymentMethod: `free` is not a valid enum value for path `paymentMethod`.",
+  "stack": "ValidationError: Payment validation failed: paymentMethod: `free` is not a valid enum value for path `paymentMethod`.\n    at Document.invalidate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3370:32)\n    at validatePath (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3145:13)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async Promise.all (index 8)\n    at async model.$__validate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:3086:3)\n    at async model.validate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/document.js:2663:5)\n    at async model.validateBeforeSave (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)\n    at async Kareem.execPre (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/kareem/index.js:65:24)\n    at async model.$__save (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/model.js:369:5)\n    at async model.save (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/model.js:609:5)"
+}
+---
+{
+  "timestamp": "2025-12-29T12:20:20.529Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-29T21:09:13.850Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-29T21:12:27.503Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-29T21:12:32.512Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-29T21:12:36.902Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at trimPrefix (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:342:13)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:297:9\n    at processParams (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:582:12)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:291:5)\n    at router.handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:186:3)"
+}
+---
+{
+  "timestamp": "2025-12-29T21:12:36.907Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-29T22:12:08.434Z",
+  "type": "AUTH_ERROR",
+  "message": "getaddrinfo ENOTFOUND ac-nysclgc-shard-00-02.wl8yd3x.mongodb.net",
+  "stack": "MongoServerSelectionError: getaddrinfo ENOTFOUND ac-nysclgc-shard-00-02.wl8yd3x.mongodb.net\n    at Topology.selectServer (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/sdam/topology.js:346:38)\n    at async tryOperation (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/operations/execute_operation.js:150:18)\n    at async executeOperation (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)\n    at async FindCursor._initialize (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/cursor/find_cursor.js:62:26)\n    at async FindCursor.cursorInit (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/cursor/abstract_cursor.js:620:27)\n    at async FindCursor.fetchBatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/cursor/abstract_cursor.js:654:13)\n    at async FindCursor.next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/cursor/abstract_cursor.js:326:17)\n    at async Collection.findOne (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongodb/lib/collection.js:313:24)\n    at async model.Query._findOne (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/query.js:2721:15)\n    at async model.Query.exec (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/mongoose/lib/query.js:4627:63)"
+}
+---
+{
+  "timestamp": "2025-12-29T22:20:03.935Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-29T23:28:36.301Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-30T00:31:30.755Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-30T01:48:37.171Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-30T05:01:48.107Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-30T21:01:29.299Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
+{
+  "timestamp": "2025-12-31T18:14:37.049Z",
+  "type": "AUTH_ERROR",
+  "message": "jwt expired",
+  "stack": "TokenExpiredError: jwt expired\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:190:21\n    at getSecret (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:97:14)\n    at module.exports [as verify] (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/jsonwebtoken/verify.js:101:10)\n    at authenticate (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/Middlewares/authMiddleware.js:13:25)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/lib/layer.js:152:17)\n    at /Users/mymac/Downloads/VoiceFlow-Ai-main latest latest/server/node_modules/router/index.js:295:15"
+}
+---
